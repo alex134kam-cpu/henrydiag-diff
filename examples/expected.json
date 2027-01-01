@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "source": "simulated",
+  "elapsed_seconds": 900.0,
+  "condition": "warm_idle",
+  "measurements": [
+    {
+      "parameter": "COOLANT_TEMP",
+      "unit": "degC",
+      "before_status": "ok",
+      "before": 88,
+      "after_status": "ok",
+      "after": 89,
+      "delta": 1
+    },
+    {
+      "parameter": "MAP",
+      "unit": "kPa",
+      "before_status": "no_response",
+      "before": null,
+      "after_status": "ok",
+      "after": 32,
+      "delta": null
+    },
+    {
+      "parameter": "RPM",
+      "unit": "rpm",
+      "before_status": "ok",
+      "before": 780,
+      "after_status": "ok",
+      "after": 750,
+      "delta": -30
+    }
+  ],
+  "dtc_changes": {
+    "before_status": "reported",
+    "after_status": "reported",
+    "newly_reported": [],
+    "no_longer_reported": [
+      "P0300"
+    ],
+    "still_reported": [
+      "P0420"
+    ]
+  },
+  "notice": "Only observed exported values are compared. A missing code, a changed reading, or matching condition labels do not establish that a vehicle is safe or repaired. This is not a diagnosis and does not determine a repair."
+}

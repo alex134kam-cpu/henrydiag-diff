@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "source": "simulated",
+  "stage": "before",
+  "timestamp": "2027-01-01T10:00:00Z",
+  "condition": "warm_idle",
+  "vehicle_alias": "11111111111111111111111111111111",
+  "ecu_alias": "22222222222222222222222222222222",
+  "protocol": "DEMO",
+  "parameters": {
+    "RPM": {
+      "status": "ok",
+      "value": 780,
+      "unit": "rpm"
+    },
+    "COOLANT_TEMP": {
+      "status": "ok",
+      "value": 88,
+      "unit": "degC"
+    },
+    "MAP": {
+      "status": "no_response",
+      "value": null,
+      "unit": "kPa"
+    }
+  },
+  "dtc": {
+    "status": "reported",
+    "codes": [
+      "P0300",
+      "P0420"
+    ]
+  }
+}
